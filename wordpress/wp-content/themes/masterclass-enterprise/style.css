@@ -1,0 +1,44 @@
+/*
+Theme Name: Master Class Enterprise
+Theme URI: https://masterclassclaims.co.ke/
+Author: Master Class Claims Services Limited
+Description: Enterprise public website theme for Master Class Claims Services Limited.
+Version: 0.1.0
+Requires at least: 6.8
+Requires PHP: 8.2
+Text Domain: masterclass-enterprise
+*/
+
+:root {
+  --mccs-maroon: #630c0b;
+  --mccs-orange: #fd7c01;
+  --mccs-maroon-700: #49100f;
+  --mccs-maroon-100: #f7e9e8;
+  --mccs-orange-100: #fff1e3;
+  --mccs-ink: #241f20;
+  --mccs-muted: #6d6567;
+  --mccs-surface: #ffffff;
+  --mccs-background: #faf8f7;
+  --mccs-gradient: linear-gradient(135deg, #630c0b 0%, #8d211c 46%, #fd7c01 100%);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--mccs-ink); background: var(--mccs-background); font-family: Inter, Arial, sans-serif; line-height: 1.65; }
+a { color: var(--mccs-maroon); text-decoration: none; }
+a:hover { color: var(--mccs-orange); }
+.mccs-container { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+.site-header { position: sticky; top: 0; z-index: 999; background: rgba(255,255,255,.96); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(99,12,11,.08); }
+.site-header__inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.site-branding img { max-height: 62px; width: auto; }
+.primary-menu { display: flex; align-items: center; gap: 24px; list-style: none; margin: 0; padding: 0; }
+.primary-menu .sub-menu { display: none; position: absolute; min-width: 260px; padding: 14px; background: white; border-radius: 16px; box-shadow: 0 24px 60px rgba(44,18,18,.16); }
+.primary-menu li { position: relative; }
+.primary-menu li:hover > .sub-menu { display: block; }
+.mccs-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--mccs-gradient); color: white; font-weight: 700; box-shadow: 0 12px 30px rgba(99,12,11,.2); }
+.mccs-button:hover { color: white; transform: translateY(-1px); }
+.site-main { min-height: 55vh; }
+.entry-content { padding: 72px 0; }
+.site-footer { padding: 70px 0 28px; color: #f8eeee; background: linear-gradient(135deg, #2c0909, #630c0b 55%, #8e2c16); }
+.site-footer img { max-height: 42px; width: auto; }
+@media (max-width: 900px) { .primary-menu { display: none; } .site-header__inner { min-height: 72px; } }
